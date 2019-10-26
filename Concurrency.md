@@ -31,7 +31,7 @@
 * 并发与并行相关但不同，并发可以自然而然的转换为可并行，同样并发也会破坏并行性。
 * 并发各执行体之间是协作的， 并行则不是。
 
-###参考：
+### 参考：
 [Concurrency-VS-Parallelism](https://www.codeproject.com/Articles/1267757/Concurrency-VS-Parallelism)
 
 [Concurrency-is-not-Parallelism](http://www.aqee.net/docs/Concurrency-is-not-Parallelism/#slide-9)
