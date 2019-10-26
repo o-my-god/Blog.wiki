@@ -3,7 +3,7 @@
 
 并发性是系统的一种属性，表示可以同时执行多个活动。一个程序可以拥有多个独立的活动，每个活动都以自己的速度执行，并且活动之间可以存在某种交互。活动的执行可以发生在不同的环境中，如：单核处理器(single-core processors)、多核处理器(muti-core processors)、多处理器(mutil-processors)甚至在分布式系统(distributed system)的多台设备上。
 
-**并发是一种将程序分解成小片段独立执行的程序设计方法**
+**并发是一种将程序分解成小片段独立执行的程序设计方法。**
 
 ### Concurrency vs Parallelism
 
