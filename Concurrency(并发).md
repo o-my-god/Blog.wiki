@@ -16,6 +16,7 @@
 > Not the same, but related, One is about structure and one is about execution.Concurrency provide a way to structure a solution to solve a problem that may(but not necessarily) be parallelizable. Concurrency is not parallelism, although it enables parallelism. If you have one processor, your program can still be concurrent but it cannot be parallel. On the other hand, a well-written concurrent program might run run efficiently in parallel on a multiprocessor.
 
 1、并发是一种问题分解和组织方法，重点是组合。他意味着将程序分解为多个任务，通过任务上下文切换交替执行。你可以称它为时间分片(time slicing)/时间重叠(overlapping time period)。
+
 2、并行是一种执行方式，重点是执行。他意味着在不同的cpu core上同时执行不同任务，任务间不需要协作，任务的结果可能相关。
 
 一个复杂的问题可以有很多种方式分解为不同的子任务，子任务可以独立执行，任务间相互协作，这个分解的过程就是并发设计，这些子任务间具有并发性。并发、并行两者不同但相关。并发设计并不是为了并行，却可以自然而然的转化为可并行。同样拆解任务的过程中也会破坏并行性。并发更关注软件设计，并行更关注硬件。在单核cpu的机器上是永远无法做到并行的。
