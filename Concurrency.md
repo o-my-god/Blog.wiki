@@ -3,7 +3,7 @@
 
 并发性是系统的一个属性，它表示可以同时执行多个活动。一个程序有“几个独立的活动，每个活动都以自己的速度执行”。此外，这些活动可能在它们之间执行某种交互。活动的并发执行可以发生在不同的环境中，比如单核处理器(single-core processors)、多核处理器(muti-core processors)、多处理器(mutil-processors)甚至可以作为分布式系统(distributed system)的一部分出现在多台机器上。然而，它们都面临相同的底层挑战:提供通过协调(coordination)和同步(synchronization)控制不同执行流的机制，同时确保一致性。
 
-> 并发是一种将程序分解成小片段独立执行的程序设计方法。
+> 并发是一种将一个程序分解成小片段独立执行的程序设计方法。
 
 # Actual Parallelism Vs Feel of Parallelism
 IT行业的技术词汇有时非常混乱，并发性和并行性就是其中之一。许多开发人员认为“并发性和并行性意味着同时执行”，这只正确了一半，他们有一个很大的区别:并发给您一种并行的感觉(Feel of parallelism)，而并行的名称意味着实际的并行(Actual Parallelism)。
@@ -17,7 +17,9 @@ IT行业的技术词汇有时非常混乱，并发性和并行性就是其中之
 
 # Concurrency Is About Design, Parallelism Is About Hardware
 
-我们先来看下google的大神rob pike对这两个术语的解释：
+为了获得并发性， 我们需要将应用程序分解成多个相互独立的执行逻辑。这种分解可以有很多设计和组合方法。当你说你的应用程序支持并发时，那么你的应用程序一定由多个小的独立的执行单元组合而成。这些独立的单元可以运行在同一个的cpu core上(Concurrency), 或者运行在多个cpu core上(Parallelism)。所以并发关注于设计重点在组合，并行关注与执行更多从硬件角度说明。
+
+最后我们看一下google的大神rob pike对这两个术语的解释：
 
 > Concurrency is **dealing** lots of things at once. 
 
@@ -25,9 +27,7 @@ IT行业的技术词汇有时非常混乱，并发性和并行性就是其中之
 
 > Not the same, but related, **One is about structure and one is about execution**.Concurrency provide a way to structure a solution to solve a problem that may(but not necessarily) be parallelizable. Concurrency is not parallelism, although it enables parallelism. If you have one processor, your program can still be concurrent but it cannot be parallel. On the other hand, a well-written concurrent program might run efficiently in parallel on a multiprocessor.
 
-1、并发是一种问题分解和组织方法，重点是组合。他意味着将程序分解为多个任务，通过任务上下文切换交替执行。你可以称它为时间分片(time slicing)/时间重叠(overlapping time period)。
 
-2、并行是一种执行方式，重点是执行。他意味着在不同的cpu core上同时执行不同任务，任务间不需要协作，任务的结果可能相关。
 
 
 
