@@ -56,13 +56,13 @@ IT行业的技术词汇有时非常混乱，并发性和并行性就是其中之
 
 > Not the same, but related, **One is about structure and one is about execution**.Concurrency 
 
-provide a way to structure a solution to solve a problem that may(but not necessarily) be parallelizable.
+> provide a way to structure a solution to solve a problem that may(but not necessarily) be parallelizable.
 
-Concurrency is not parallelism, although it enables parallelism. If you have one processor, your 
+> Concurrency is not parallelism, although it enables parallelism. If you have one processor, your 
 
-program can still be concurrent but it cannot be parallel. On the other hand, a well-written concurrent 
+> program can still be concurrent but it cannot be parallel. On the other hand, a well-written concurrent 
 
-program might run efficiently in parallel on a multiprocessor.
+> program might run efficiently in parallel on a multiprocessor.
 
 
 
