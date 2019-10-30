@@ -19,7 +19,7 @@ IT行业的技术词汇有时非常混乱，并发性和并行性就是其中之
 # _Why a Feel of Parallelism and Why Not Actual?_
 
 为了实现实际的并行性，我们需要专用的内核、独立的内存等等。
-我们需要更多的资源。资源的共享使我们无法正在的并行。
+我们需要更多的资源，资源的共享使我们无法正在的并行。
 
 # _Concurrency Is About Design, Parallelism Is About Hardware_
 
